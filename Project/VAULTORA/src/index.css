@@ -1,0 +1,201 @@
+body {
+  margin: 0;
+}
+
+/* header */
+.header-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-decoration: none;
+  border-bottom: 1px solid rgb(224, 224, 224);
+  /* position: fixed; */
+  width: 100%;
+  background-color: aliceblue;
+  /* z-index: 1000; */
+  .logo {
+    width: 16rem;
+  }
+  .nav-bar {
+    display: flex;
+    justify-content: center;
+  }
+  .anouncement {
+    display: flex;
+    gap: 2rem;
+  }
+  Button {
+    height: 2.5rem;
+        border-radius: 8.2rem;
+    a {
+      text-decoration: none;
+      color: rgb(0, 1, 8);
+      font-weight: 500;
+      font-size: smaller;
+    }
+  }
+}
+
+/* login Page */
+
+/* body{
+  background: url('src/assets/locker.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} */
+
+.login-ctr {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  padding-top: 4rem;
+}
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 3rem;
+  gap: 1rem;
+  box-shadow:
+    rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  border-radius: 10px;
+  width: 35%;
+  height: 100%;
+  h1 {
+    text-align: center;
+    font-family: sans-serif;
+  }
+  .first-time-register {
+    display: flex;
+    justify-content: space-between;
+  }
+  Button{
+    border-radius: 4rem;
+  }
+}
+
+/* Register-Page */
+.register-ctr {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  padding-top: 1rem;
+}
+.register {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  gap: 2rem;
+  box-shadow:
+    rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  border-radius: 10px;
+  width: 48%;
+  height: 100%;
+  h1 {
+    text-align: center;
+  }
+  div {
+    display: flex;
+    column-gap: 3rem;
+  }
+  Button{
+    border-radius: 4rem;
+  }
+}
+
+/* Home-page */
+.home-ctr {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  padding: 3rem 2rem;
+  font-family: sans-serif;
+  text-align: center;
+  line-height: 2rem;
+  letter-spacing: 0.04rem;
+  background-image: url("src/assets/home-images/background.png");
+  height: 39.1rem;
+  background-repeat: no-repeat;
+  .home-a {
+    display: flex;
+    gap: 4rem;
+    justify-content: space-around ;
+    div {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3rem;
+      width: 15rem;
+    }
+            Button {
+            width: 20rem;
+            color: rgb(255 255 255 / 87%);
+            background-color: rgba(0, 0, 0, 0.26);
+            height: 4rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: solid 2px oklab(0.81 -0.02 -0.04);
+            border-radius: 80px;
+        }   
+    
+  }
+  .head-line {
+    width: 54%;
+    display: flex;
+    flex-direction: column;
+    align-items: right;
+  }
+  img {
+    width: 17rem;
+  }
+  .home-services {
+    display: flex;
+    gap: 1rem;
+    div {
+      display: flex;
+      flex-direction: column;
+      width: 25%;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      padding: 0.5rem;
+      /* border: solid; */
+      /* border-color: rgb(99, 156, 189); */
+      box-shadow:
+        rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+        rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+      border-radius: 10px;
+      img{
+        height: 40%;
+      }
+    }
+  }
+}
+
+/* services */
+
+.service {
+  width: 29%;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  /* border: solid; */
+  /* border-color: rgb(99, 156, 189); */
+  box-shadow:
+    rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  border-radius: 10px;
+}
+
+.service-list-ctr {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  padding: 2rem;
+}
